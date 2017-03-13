@@ -9,6 +9,6 @@ Please see documentation for more information.
 ## Documentation
 
 * [Getting started](https://github.com/RagtimeWilly/Tangram/wiki/Getting-started)
-* [Creating an aggregate](https://github.com/RagtimeWilly/Tangram/wiki/Aggregates)
-* [Event stores](https://github.com/RagtimeWilly/Tangram/wiki/Aggregates)
+* [Creating an aggregate](https://github.com/RagtimeWilly/Tangram/wiki/Creating-an-aggregate)
+* [Event stores](https://github.com/RagtimeWilly/Tangram/wiki/Event-stores)
 * [Using snapshots](https://github.com/RagtimeWilly/Tangram/wiki/Using-snapshots)

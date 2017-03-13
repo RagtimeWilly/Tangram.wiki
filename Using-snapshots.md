@@ -1,10 +1,10 @@
 ## ISnapshotAggregate
 
-If you wish to make use of the snapshotting functionality available in the event store your aggregate must implement the [ISnapshotAggregate](https://github.com/RagtimeWilly/Tangram/blob/master/src/Tangram/ISnapshotAggregate.cs) interface. This is a simple extension of the `IAggregate` interface described [here](https://github.com/RagtimeWilly/Tangram/wiki/Creating-an-aggregate) that provides methods for converting an aggregate to and from a snapshot representation.
+If you wish to make use of the snapshotting functionality available in the event stores your aggregate must implement the [ISnapshotAggregate](https://github.com/RagtimeWilly/Tangram/blob/master/src/Tangram/ISnapshotAggregate.cs) interface. This is a simple extension of the `IAggregate` interface described [here](https://github.com/RagtimeWilly/Tangram/wiki/Creating-an-aggregate) that provides methods for converting an aggregate to and from a snapshot.
 
-## And example
+## An example
 
-Extending the example customer aggregate described in the [creating an aggregate page](https://github.com/RagtimeWilly/Tangram/wiki/Creating-an-aggregate) the snapshot methods would look like this:
+Extending the example customer aggregate described in the [creating an aggregate page](https://github.com/RagtimeWilly/Tangram/wiki/Creating-an-aggregate) a version with snapshotting enabled would look like this:
 
 ```
 public class Customer : AggregateBase, ISnapshotAggregate<CustomerSnapshot>

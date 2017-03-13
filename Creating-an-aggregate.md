@@ -77,11 +77,11 @@ public Customer()
 }
 ```
 
-### Snapshotting
+## Snapshotting
 
 For information about adding snapshotting to aggregates please see [using snapshots](https://github.com/RagtimeWilly/Tangram/wiki/Using-snapshots)
 
-### Full example
+## Full example
 
 The full aggregate class described above would be:
 
